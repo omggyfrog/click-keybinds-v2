@@ -1,0 +1,44 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"mac": "2.2091",
+		"android": "2.2091"
+	},
+	"id": "claude.click-keybinds",
+	"name": "Click Keybinds",
+	"version": "v1.0.0",
+	"developer": "Claude",
+	"description": "Choose which keys click for Player 1 and Player 2, separately in levels and in the editor playtest. Ctrl works as a key.",
+	"tags": ["gameplay", "editor", "utility"],
+	"settings": {
+		"p1-click-ingame": {
+			"type": "keybind",
+			"name": "Player 1 click (in levels)",
+			"description": "Keys that click for Player 1 while you are playing a level. Ctrl works, on its own or in a combo like Ctrl+Space. You can add more than one key.",
+			"category": "universal",
+			"default": []
+		},
+		"p2-click-ingame": {
+			"type": "keybind",
+			"name": "Player 2 click (in levels)",
+			"description": "Keys that click for Player 2 while you are playing a level. Ctrl works, on its own or in a combo like Ctrl+Space. You can add more than one key.",
+			"category": "universal",
+			"default": []
+		},
+		"p1-click-editor": {
+			"type": "keybind",
+			"name": "Player 1 click (editor playtest)",
+			"description": "Keys that click for Player 1 while a playtest is running in the level editor. Ctrl works, on its own or in a combo like Ctrl+Space.",
+			"category": "universal",
+			"default": []
+		},
+		"p2-click-editor": {
+			"type": "keybind",
+			"name": "Player 2 click (editor playtest)",
+			"description": "Keys that click for Player 2 while a playtest is running in the level editor. Ctrl works, on its own or in a combo like Ctrl+Space.",
+			"category": "universal",
+			"default": []
+		}
+	}
+}

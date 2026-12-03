@@ -1,0 +1,7 @@
+build/
+.cache/
+.vscode/
+.idea/
+*.geode
+CMakeUserPresets.json
+compile_commands.json
